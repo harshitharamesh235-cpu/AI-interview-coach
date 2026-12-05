@@ -1,0 +1,24 @@
+# AI Interview Coach Tasks (Phase 3 Extensions)
+
+- [x] **1. Scaffolding & Setup**
+  - [x] Add `reportlab` to requirements.txt and run pip install
+- [x] **2. Interviewer Personas**
+  - [x] Update question-generation and feedback prompts to support persona styling
+  - [x] Update `/api/questions/generate` endpoint to accept and record `persona`
+  - [x] Add persona selection UI cards on SetupPage.jsx
+- [x] **3. Adaptive Difficulty**
+  - [x] Implement just-in-time sequential question generation endpoint `/api/questions/next`
+  - [x] Update frontend states in SessionContext.jsx and routing in InterviewPage.jsx to load questions sequentially
+- [x] **4. Follow-up Questions**
+  - [x] Create followup check service prompt `followup_question.txt`
+  - [x] Create `/api/answers/submit-audio` and `/submit` logic checks to generate follow-up questions
+  - [x] Add follow-up question input fields on FeedbackPage.jsx
+- [x] **5. PDF Export of Final Report**
+  - [x] Expose `GET /api/report/{session_id}/pdf` endpoint using reportlab to build a beautifully formatted PDF report
+  - [x] Add a download action button on FinalReportPage.jsx
+- [x] **6. Progress Dashboard**
+  - [x] Implement sessions index inside `sessions.json` and a `/api/history` retrieval route
+  - [x] Add a `HistoryPage.jsx` displaying session scores over time in a Recharts LineChart
+  - [x] Link the History Dashboard from HomePage.jsx
+- [x] **7. Verification**
+  - [x] Extend pytest suite and run walkthrough verification
